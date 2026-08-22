@@ -1,0 +1,29 @@
+    <!-- Link do Telegram fornecido -->
+    <a class="btn" href="https://t.me/+Ub1VqSIjlRg2ZGYx" target="_blank" rel="noopener">ACESSE OS CONTEÚDOS 👀🔞</a>
+
+    <!-- Botão de compartilhar (usa o invite link como URL compartilhada) -->
+    <a class="share" href="https://t.me/share/url?url=https%3A%2F%2Ft.me%2F%2BUb1VqSIjlRg2ZGYx&text=Confira%20este%20conte%C3%BAdo%20no%20Telegram!" target="_blank" rel="noopener">Compartilhar</a>
+
+    <div class="features" style="margin-top:18px">
+      <div class="card"><strong>Conteúdo direto</strong><div>Notícias, análises e materiais no Telegram.</div></div>
+      <div class="card"><strong>Sem enrolação</strong><div>Postagens objetivas e frequentes.</div></div>
+      <div class="card"><strong>Comunidade</strong><div>Interaja e comente nas postagens.</div></div>
+    </div>
+  </div>
+
+  <aside style="min-width:260px">
+    <div style="background:rgba(0,0,0,0.25);padding:18px;border-radius:12px">
+      <h3 style="margin:0 0 10px">Últimas postagens</h3>
+      <div style="font-size:.95rem;line-height:1.4;color:#cfe7ff">
+        <!-- Preencha manualmente ou substitua por integração automática se desejar -->
+        <div style="margin-bottom:10px"><strong>Post 1</strong><div style="color:#9fb7d6">Resumo ou destaque.</div></div>
+        <div style="margin-bottom:10px"><strong>Post 2</strong><div style="color:#9fb7d6">Resumo ou destaque.</div></div>
+        <div style="margin-bottom:10px"><strong>Post 3</strong><div style="color:#9fb7d6">Resumo ou destaque.</div></div>
+      </div>
+    </div>
+  </aside>
+</section>
+
+<footer>
+  <div>© 2026 Conteúdos no Telegram</div>
+</footer>
